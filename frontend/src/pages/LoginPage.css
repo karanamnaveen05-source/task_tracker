@@ -1,0 +1,48 @@
+/* Reset default margins */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden; /* ✅ no scrollbars */
+}
+
+.login-page {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden; /* ✅ ensures no scroll */
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ✅ fills screen without overflow */
+  display: block;    /* removes inline gaps */
+  filter: brightness(0.6);
+}
+
+.form-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  width: 350px;
+  max-width: 90vw; /* ✅ prevents overflow on small screens */
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #003366;
+}
+
+.login-form .ant-input,
+.login-form .ant-input-password {
+  border-radius: 6px;
+}
